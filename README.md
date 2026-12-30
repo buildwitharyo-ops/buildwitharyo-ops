@@ -6,26 +6,26 @@ Indonesia (UTC+7) · [LinkedIn](https://www.linkedin.com/in/aryo-pradana-0698203
 I founded [ACTA](https://www.actainstalasiaudiovisual.com/) to design and install audiovisual systems. I build software that lets clients try a room before installation and gives operators control of the equipment once it’s in use.
 
 <p align="center">
-<a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#cinematic"><img src="assets/showroom.jpg" width="100%" alt="ACTA Virtual Experience — play the 60-second 3D showroom tour from the Grand Lobby"></a>
+<a href="https://experience.actatechnologies.com/#cinematic"><img src="assets/showroom.jpg" width="100%" alt="ACTA Virtual Experience — play the 60-second 3D showroom tour from the Grand Lobby"></a>
 <br>
-<a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#boardroom"><img src="assets/boardroom.jpg" width="49%" alt="Open the Executive Boardroom and try speaker tracking"></a> <a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#kelas"><img src="assets/classroom.jpg" width="49%" alt="Open the Hybrid Classroom and try the remote student view"></a>
+<a href="https://experience.actatechnologies.com/#boardroom"><img src="assets/boardroom.jpg" width="49%" alt="Open the Executive Boardroom and try speaker tracking"></a> <a href="https://experience.actatechnologies.com/#kelas"><img src="assets/classroom.jpg" width="49%" alt="Open the Hybrid Classroom and try the remote student view"></a>
 </p>
 
-**[Launch live demo ↗](https://acta-virtual-experience.aryopradana31.chatgpt.site/#cinematic)** &nbsp; · &nbsp; [Explore freely](https://acta-virtual-experience.aryopradana31.chatgpt.site/#lobby) &nbsp; · &nbsp; [Room gallery](https://acta-virtual-experience.aryopradana31.chatgpt.site/gallery.html)
+**[Launch live demo ↗](https://experience.actatechnologies.com)** &nbsp; · &nbsp; [60-second tour](https://experience.actatechnologies.com/#cinematic) &nbsp; · &nbsp; [AV Gallery](https://experience.actatechnologies.com/#gallery)
 
 ### ACTA Virtual Experience
 
 *What will someone joining remotely see when a different person starts speaking?* I built this interactive 3D showroom to answer that question during sales calls. It runs in the browser using **WebGL 2** and scenes modeled in **Blender**.
 
-- **[Boardroom](https://acta-virtual-experience.aryopradana31.chatgpt.site/#boardroom)** — Select **Auto Tracking** to watch a simulated PTZ camera follow four speakers. Open **X-Ray** to trace the video signal.
-- **[Hybrid Classroom](https://acta-virtual-experience.aryopradana31.chatgpt.site/#kelas)** — Select **Remote view** to switch between the camera feed and the lesson slides from a student’s perspective.
+- **[Boardroom](https://experience.actatechnologies.com/#boardroom)** — Select **Auto Tracking** to watch a simulated PTZ camera follow four speakers. Open **X-Ray** to trace the video signal.
+- **[Hybrid Classroom](https://experience.actatechnologies.com/#kelas)** — Press **V** or select **Peserta daring** (remote student) to switch between the camera feed and the lesson slides.
 
 <details>
 <summary>How the simulation works</summary>
 
 The classroom uses virtual microphone activity and each speaker’s position to steer two cameras. The teacher and remote student share the same slide and whiteboard state. The demo runs locally in the browser without accessing a visitor’s camera or microphone.
 
-The 60-second tour moves through 11 camera shots in the same 3D scene. Select **Explore** during the tour to take control of the room. Browsers without WebGL 2 open a still gallery.
+The 60-second tour moves through 11 camera shots in the same 3D scene. Press **E** or select **Jelajahi** (explore) during the tour to take control of the room.
 
 </details>
 

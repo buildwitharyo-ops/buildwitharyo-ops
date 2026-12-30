@@ -5,9 +5,11 @@ Indonesia (UTC+7) · [LinkedIn](https://www.linkedin.com/in/aryo-pradana-0698203
 
 I founded [ACTA](https://www.actainstalasiaudiovisual.com/) to design and install audiovisual systems. I build software that lets clients try a room before installation and gives operators control of the equipment once it’s in use.
 
+<p align="center">
 <a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#cinematic"><img src="assets/showroom.jpg" width="100%" alt="ACTA Virtual Experience — play the 60-second 3D showroom tour from the Grand Lobby"></a>
 <br>
-<a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#boardroom"><img src="assets/boardroom.jpg" width="49.5%" alt="Open the Executive Boardroom and try speaker tracking"></a> <a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#kelas"><img src="assets/classroom.jpg" width="49.5%" alt="Open the Hybrid Classroom and try the remote student view"></a>
+<a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#boardroom"><img src="assets/boardroom.jpg" width="49%" alt="Open the Executive Boardroom and try speaker tracking"></a> <a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#kelas"><img src="assets/classroom.jpg" width="49%" alt="Open the Hybrid Classroom and try the remote student view"></a>
+</p>
 
 **[Launch live demo ↗](https://acta-virtual-experience.aryopradana31.chatgpt.site/#cinematic)** &nbsp; · &nbsp; [Explore freely](https://acta-virtual-experience.aryopradana31.chatgpt.site/#lobby) &nbsp; · &nbsp; [Room gallery](https://acta-virtual-experience.aryopradana31.chatgpt.site/gallery.html)
 

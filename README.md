@@ -1,33 +1,48 @@
 # Aryo Pradana
 
-**Solutions Engineer · AV Systems & Software Integration**  
-Indonesia (UTC+7) · [LinkedIn](https://www.linkedin.com/in/aryo-pradana-069820341/) · [aryo.actlab@gmail.com](mailto:aryo.actlab@gmail.com)
+**Solutions Engineer · AV systems & software integration**  
+Indonesia (UTC+7) · [LinkedIn](https://www.linkedin.com/in/aryo-pradana-069820341/) · [Email](mailto:aryo.actlab@gmail.com)
 
-I’m the founder of [ACTA](https://www.actainstalasiaudiovisual.com/), an audiovisual systems integrator in Indonesia. My background is in live production and business development. I scope systems with clients, build interactive demos and develop software that connects cameras, mixers and video decoders.
+I founded [ACTA](https://www.actainstalasiaudiovisual.com/) to design and install audiovisual systems. I build software that lets clients try a room before installation and gives operators control of the equipment once it’s in use.
 
-I’m open to international **technical presales and solutions engineering roles**, as well as remote device and API integration projects.
+<a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#cinematic"><img src="assets/showroom.jpg" width="100%" alt="ACTA Virtual Experience — play the 60-second 3D showroom tour from the Grand Lobby"></a>
+<br>
+<a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#boardroom"><img src="assets/boardroom.jpg" width="49.5%" alt="Open the Executive Boardroom and try speaker tracking"></a> <a href="https://acta-virtual-experience.aryopradana31.chatgpt.site/#kelas"><img src="assets/classroom.jpg" width="49.5%" alt="Open the Hybrid Classroom and try the remote student view"></a>
 
-### [ACTA Room Planner](https://www.actainstalasiaudiovisual.com/plan) · Interactive demo
+**[Launch live demo ↗](https://acta-virtual-experience.aryopradana31.chatgpt.site/#cinematic)** &nbsp; · &nbsp; [Explore freely](https://acta-virtual-experience.aryopradana31.chatgpt.site/#lobby) &nbsp; · &nbsp; [Room gallery](https://acta-virtual-experience.aryopradana31.chatgpt.site/gallery.html)
 
-*Will everyone at the table be in frame?* Try the 12-seat **Boardroom** preset, then open **Camera POV**. The planner checks each seat against the camera’s field of view and turns the room layout into a design brief with equipment counts and warnings.
+### ACTA Virtual Experience
 
-[Camera geometry](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/lib/plan/ptz.ts) · [Playwright tests](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/tests/e2e/plan-ptz.spec.ts) · [Design brief](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/lib/plan/inquiry.ts)
+*What will someone joining remotely see when a different person starts speaking?* I built this interactive 3D showroom to answer that question during sales calls. It runs in the browser using **WebGL 2** and scenes modeled in **Blender**.
+
+- **[Boardroom](https://acta-virtual-experience.aryopradana31.chatgpt.site/#boardroom)** — Select **Auto Tracking** to watch a simulated PTZ camera follow four speakers. Open **X-Ray** to trace the video signal.
+- **[Hybrid Classroom](https://acta-virtual-experience.aryopradana31.chatgpt.site/#kelas)** — Select **Remote view** to switch between the camera feed and the lesson slides from a student’s perspective.
 
 <details>
-<summary>Engineering note · What changes when a camera is mounted upside down?</summary>
+<summary>How the simulation works</summary>
 
-The operator still expects “pan right” to move the view right. In the [simulation test](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/tests/unit/plan-ptz.test.ts), a 15° pan and 20° tilt become −15° and −20° at the motors when the camera is inverted. The corrected view stays the same. The planner also limits movement to the available travel for that mounting position.
+The classroom uses virtual microphone activity and each speaker’s position to steer two cameras. The teacher and remote student share the same slide and whiteboard state. The demo runs locally in the browser without accessing a visitor’s camera or microphone.
+
+The 60-second tour moves through 11 camera shots in the same 3D scene. Select **Explore** during the tour to take control of the room. Browsers without WebGL 2 open a still gallery.
 
 </details>
 
-### ACTA Core · AV device control
+## More work
 
-During a live event, an operator needs to know which feed is actually selected. The NDI driver I helped build checks the decoder’s selected source before reporting a successful switch. The local runtime gives each device its own command queue, so the operator can still move a camera while a decoder retries.
+**ACTA Core · Device control**  
+I helped build a Node.js runtime that checks which source an NDI decoder actually selected before reporting a successful switch. Each device has its own command queue so an operator can move a camera while a decoder retries.
 
-*TypeScript · Node.js · REST · WebSockets · VISCA over IP · NDI*
+**ACTA OS · Sales and project delivery**  
+I connected the CRM and project tracker so both teams work from the same meeting notes. An edit check prevents one person from silently overwriting another’s changes.
 
-### [Catalog automation](https://github.com/buildwitharyo-ops/acta-integrator/tree/main/lib/catalog-pipeline) · Business software
+**[ACTA Room Planner](https://www.actainstalasiaudiovisual.com/plan) · Camera coverage**  
+Pick the 12-seat Boardroom preset and open **Camera POV** to check every seat against the camera’s field of view. The planner turns the layout into an equipment list and design brief.  
+[Camera geometry](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/lib/plan/ptz.ts) · [Simulation tests](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/tests/unit/plan-ptz.test.ts) · [Design brief](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/lib/plan/inquiry.ts)
 
-I built a workflow that imports vendor spreadsheets, checks for duplicates against the Supabase catalog, and queues AI-assisted product research for human review. The matching rules catch model names that differ only in punctuation, even when the same product appears twice in one sheet.
+**[Catalog automation](https://github.com/buildwitharyo-ops/acta-integrator/tree/main/lib/catalog-pipeline) · Data integration**  
+I built a vendor spreadsheet importer that detects duplicate models, checks them against a Supabase catalog and queues product research for human review.  
+[Matching logic](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/lib/catalog-pipeline/dedupe.ts) · [Background jobs](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/trigger/research-item.ts)
 
-[Matching logic](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/lib/catalog-pipeline/dedupe.ts) · [Background jobs and retries](https://github.com/buildwitharyo-ops/acta-integrator/blob/main/trigger/research-item.ts)
+---
+
+Open to international **solutions engineering and technical presales roles**, plus remote device and API integration projects. [Get in touch](mailto:aryo.actlab@gmail.com)
